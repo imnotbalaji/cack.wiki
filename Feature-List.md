@@ -1,1 +1,18 @@
-To be added
+#### Hosting 
+
+#### User Authentication (2 days)
+* Users can sign-up for a new account with username/ email
+* Users cannot use any of the primary features (DMs, Channels) without logging in 
+* Two different demo logins for the site (to test live chat)
+
+#### Direct Messaging (one or more users) (3 days)
+* Users can search for other users and message them 
+* Messages persist to database and users can view a history of all messages between them 
+* Users can edit and delete any message that they have written 
+* Messages are updated in real-time (using WebSockets)
+
+#### Channels - CRUD (2 days)
+
+* Users can (1) create channels and (2) search for and join channels with other users
+* Channels have many members and users can join many channels 
+* Channel members can send and receive messages in channels they are subscribed to
