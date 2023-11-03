@@ -13,6 +13,7 @@
 
 #### Channels - CRUD (2 days)
 
-* Users can (1) create channels and (2) search for and join channels with other users
+* Users can (1) create channels with users and (2) search for and join channels with other users
 * Channels have many members and users can join many channels 
 * Channel members can send and receive messages in channels they are subscribed to
+* Messages are updated in real-time (using WebSockets)
