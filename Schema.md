@@ -28,3 +28,13 @@
 | id          	| bigint    	| not null, primary key                                 	|
 | dm_id       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
 | member_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
+
+#### `messages`
+
+| column name 	| data type 	| details                                               	|
+|-------------	|-----------	|-------------------------------------------------------	|
+| id          	| bigint    	| not null, primary key                                 	|
+| dm_id       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
+| author_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
+| message     	| text      	| not null                                              	|
+|             	|           	|                                                       	|
