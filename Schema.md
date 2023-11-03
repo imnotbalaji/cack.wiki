@@ -38,4 +38,3 @@
 | dm_id       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
 | author_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
 | message     	| text      	| not null                                              	|
-|             	|           	|                                                       	|
