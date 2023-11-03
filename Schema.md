@@ -11,7 +11,7 @@
 | `updated_at`      	| datetime  	| not null                  	|
 
 * `has_many :channels`
-* `has_many :direct_messages`
+* `has_many :direct_messages through: direct_messages_join_table`
 
 #### `direct_messages`
 
@@ -19,7 +19,8 @@
 |-------------	|-----------	|-----------------------	|
 | id          	| bigint    	| not null, primary key 	|
 
-
+* `has_many :members through: direct_messages_join_table`
+* `has_many :messages`
 
 #### `direct_messages_join_table`
 
