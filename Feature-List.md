@@ -16,4 +16,8 @@
 * Users can (1) create channels with users and (2) search for and join channels with other users
 * Channels have many members and users can join many channels 
 * Channel members can send and receive messages in channels they are subscribed to
+
+
+#### Bonus features (Notification)
+* Users receive notifications if channels or DMs that they are subscribed to receive any messages
 * Messages are updated in real-time (using WebSockets)
