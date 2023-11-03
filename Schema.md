@@ -14,3 +14,17 @@
 * `has_many :direct_messages`
 
 #### `direct_messages`
+
+| column name 	| data type 	| details               	|
+|-------------	|-----------	|-----------------------	|
+| id          	| bigint    	| not null, primary key 	|
+
+
+
+#### `direct_messages_join_table`
+
+| column name 	| data type 	| details                                               	|
+|-------------	|-----------	|-------------------------------------------------------	|
+| id          	| bigint    	| not null, primary key                                 	|
+| dm_id       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
+| member_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
