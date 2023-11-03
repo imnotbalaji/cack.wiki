@@ -16,6 +16,7 @@
 * Users can (1) create channels with users and (2) search for and join channels with other users
 * Channels have creators, many members and users can join many channels 
 * Channel members can send and receive messages in channels they are subscribed to
+* Users can start threads against particular messages and continue their chat
 
 
 #### Bonus features (Notification)
