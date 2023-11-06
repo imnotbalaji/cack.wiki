@@ -20,9 +20,11 @@
 
 #### Feature (Thread) - CRUD (2 days)
 
-* Users can start threads in response to messages (in DMs)
+* Users can start threads in response to messages (in DMs or channels)
 
 #### Bonus feature (Workspace)
+* Users can join workspaces.
+* Channels and DMs exist only within workspace - users can only join channels/ DMs with users in the same workspace
 
 
 
