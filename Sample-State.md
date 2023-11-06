@@ -69,5 +69,13 @@ channels: {1:{
           },
 session: {
           current_user: 2
-         }
-}```
+         },
+errors: {
+         login: ["Invalid credentials"] 
+         message: ["message body cannot be blank"]
+          },
+ui: {
+  loading: false,
+  theme: day/ night
+   }
+}
