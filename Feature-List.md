@@ -18,7 +18,7 @@
 * Channel members can send and receive messages in channels they are subscribed to
 * Users can start threads against particular messages and continue their chat
 
-#### Feature (Thread)
+#### Feature (Thread) - CRUD (2 days)
 
 * Users can start threads in response to messages (in DMs)
 
