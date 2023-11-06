@@ -39,3 +39,11 @@
 | author_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
 | dm_id       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
 |             	|           	|                                                       	|
+
+
+#### `channels`
+
+| column name 	| data type 	| details                         	|
+|-------------	|-----------	|---------------------------------	|
+| id          	| bigint    	| not null, primary key           	|
+| name        	| string    	| not null, indexed, unique: true 	|
