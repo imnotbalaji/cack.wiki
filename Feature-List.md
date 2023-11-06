@@ -18,6 +18,15 @@
 * Channel members can send and receive messages in channels they are subscribed to
 * Users can start threads against particular messages and continue their chat
 
+#### Feature (Thread)
+
+* Users can start threads in response to messages (in DMs)
+
+#### Bonus feature (Workspace)
+
+
+
+
 
 #### Bonus features (Notification)
 * Users receive notifications if channels or DMs that they are subscribed to receive any messages
