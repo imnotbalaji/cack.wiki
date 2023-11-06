@@ -37,7 +37,8 @@
 | id          	| bigint    	| not null, primary key                                 	|
 | message     	| text      	| not null                                              	|
 | author_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
-| dm_id       	| bigint    	| not null, indexed, polymorphic: {messages, channels}	        |       
+| conversation_id      	| bigint    	| not null, indexed, polymorphic: {dms, channels}	        |       
+| conversation_type    	| bigint    	| not null, indexed, polymorphic: {dms, channels}	        |       
 
 
 #### `channels`
