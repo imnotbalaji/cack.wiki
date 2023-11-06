@@ -47,3 +47,12 @@
 |-------------	|-----------	|---------------------------------	|
 | id          	| bigint    	| not null, primary key           	|
 | name        	| string    	| not null, indexed, unique: true 	|
+
+
+#### `channels_join_table`
+
+| column name 	| data type 	| details                                     	|
+|-------------	|-----------	|---------------------------------------------	|
+| id          	| bigint    	| not null, primary key                       	|
+| channel_id  	| bigint    	| not null, indexed, foreign_key: {to_table: channels} 	|
+| member_id   	| bigint    	| not null, indexed, foreign_key: {to_table: users}    	|
