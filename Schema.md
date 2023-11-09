@@ -24,8 +24,8 @@
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | `id`          	| bigint    	| not null, primary key 	|
-| `created_at`          	| datetime    	| not null, primary key 	|
-| `updated_at`          	| bigint    	| not null, primary key 	|
+| `created_at`          	| datetime    	| not null 	|
+| `updated_at`          	| bigint    	| not null|
 
 * `has_many :dm_members` 
 * `has_many :members, through :dm_members, source: :member`
