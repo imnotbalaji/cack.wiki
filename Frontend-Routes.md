@@ -1,6 +1,6 @@
 * '/'
-  * `NavBar`
-  * 
+  * `<NavBar`
+  * ``
   * `<Route path = "/userProfile"> Profile </Route>`
 
 * `/login`
