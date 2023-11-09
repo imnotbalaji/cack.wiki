@@ -12,8 +12,8 @@
 | created_at      	| datetime  	| not null                             	|
 | updated_at      	| datetime  	| not null                             	|
 
-* `has_many :dm_members
-* `has_many :dms through: :dm_members source: :direct_messages
+* `has_many :dm_members`
+* `has_many :dms through: :dm_members source: :direct_messages`
 
 #### `direct_messages`
 
@@ -21,10 +21,9 @@
 |-------------	|-----------	|-----------------------	|
 | id          	| bigint    	| not null, primary key 	|
 
-* `has_many :dm_members 
-* `has_many :members, through :dm_members, source: :members
-
-
+* `has_many :dm_members` 
+* `has_many :members, through :dm_members, source: :members`
+* `has_many :messages, as: :conversation` (polymorphic association)
 
 #### `dm_members` (Join Table)
 
@@ -34,20 +33,21 @@
 | dm_id       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
 | member_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
 
-* `belongs_to :direct_message
-* `belongs_to :members
+* `belongs_to :direct_message`
+* `belongs_to :members`
 
 #### `messages`
 
-| column name 	| data type 	| details                                               	|
-|-------------	|-----------	|-------------------------------------------------------	|
-| id          	| bigint    	| not null, primary key                                 	|
-| message     	| text      	| not null                                              	|
-| author_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
-| thread_id   	| bigint    	| foreign_key: {to - messages} , can be null        	|
-| conversation_id      	| bigint    	| not null, indexed, polymorphic: {dms, channels}	        |       
-| conversation_type    	| bigint    	| not null, indexed, polymorphic: {dms, channels}	        |       
+| column name       	| data type 	| details                                         	|
+|-------------------	|-----------	|-------------------------------------------------	|
+| id                	| bigint    	| not null, primary_key                           	|
+| message           	| text      	| not null                                        	|
+| author_id         	| bigint    	| not null, indexed, foreign_key: {to:users}      	|
+| conversation_id   	| bigint    	| not null, indexed, polymorphic: {dms, channels} 	|
+| conversation_type 	| string    	| not null, polymorphic: {dms, channels}          	|
 
+*`belongs_to: :author (class_name: :user)`
+* `belongs_to :conversation, polymorphic: true`
 
 #### `channels`
 
@@ -56,6 +56,7 @@
 | id          	| bigint    	| not null, primary key           	|
 | name        	| string    	| not null, indexed, unique: true 	|
 
+* `has_many :messages, as: :conversation` (polymorphic association)
 
 #### `channels_join_table`
 
