@@ -24,6 +24,8 @@
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
 | `id`          	| bigint    	| not null, primary key 	|
+| `created_at`          	| datetime    	| not null, primary key 	|
+| `updated_at`          	| bigint    	| not null, primary key 	|
 
 * `has_many :dm_members` 
 * `has_many :members, through :dm_members, source: :member`
@@ -33,9 +35,10 @@
 
 | column name 	| data type 	| details                                               	|
 |-------------	|-----------	|-------------------------------------------------------	|
-| id          	| bigint    	| not null, primary key                                 	|
-| dm_id       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
-| member_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
+| `id`          	| bigint    	| not null, primary key                                 	|
+| `dm_id`       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
+| `member_id`   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
+
 
 * `belongs_to :direct_message`
 * `belongs_to :member`
@@ -59,8 +62,10 @@
 
 | column name 	| data type 	| details                         	|
 |-------------	|-----------	|---------------------------------	|
-| id          	| bigint    	| not null, primary key           	|
-| name        	| string    	| not null, indexed, unique: true 	|
+| `id`          	| bigint    	| not null, primary key           	|
+| `name`        	| string    	| not null, indexed, unique: true 	|
+| `created_at`        	| datetime    	| not null, indexed, unique: true 	|
+| `updated_at`        	| datetime    	| not null, indexed, unique: true 	|
 
 * `has_many :messages, as: :conversation` (polymorphic association)
 * `has_many :members through: :channel_members, source: :member`
