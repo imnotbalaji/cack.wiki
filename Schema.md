@@ -14,6 +14,7 @@
 
 * `has_many :dm_members`
 * `has_many :dms through: :dm_members source: :direct_messages`
+* `has_many :channels through: :channel_members source: :channel
 
 #### `direct_messages`
 
@@ -57,11 +58,15 @@
 | name        	| string    	| not null, indexed, unique: true 	|
 
 * `has_many :messages, as: :conversation` (polymorphic association)
+* `has_many :members through: :channel_members, source: :member
 
-#### `channels_join_table`
+#### `channel_members`(join_table
 
 | column name 	| data type 	| details                                     	|
 |-------------	|-----------	|---------------------------------------------	|
 | id          	| bigint    	| not null, primary key                       	|
 | channel_id  	| bigint    	| not null, indexed, foreign_key: {to_table: channels} 	|
 | member_id   	| bigint    	| not null, indexed, foreign_key: {to_table: users}    	|
+
+* `belongs_to: :channel`
+* `belongs_to: :member`
