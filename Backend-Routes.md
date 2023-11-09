@@ -6,7 +6,7 @@
 
 `users`
 * `POST /api/users` - sign up
-* `GET /api/user/:id` - get relevant information for users
+* `GET /api/user/:id` - get relevant information for user profile page/ channels/ dm subscriptions
 
 `session`
 
