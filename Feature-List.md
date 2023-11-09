@@ -7,31 +7,32 @@ Feature List
 * Users cannot use any of the primary features (DMs, Channels) without logging in 
 * Two different demo logins for the site (to test live chat)
 
-#### Direct Messaging (one or more users) (3 days)
+#### 3. Direct Messaging (one or more users) (3 days)
 * Users can search for other users and message them 
 * Messages persist to database and users can view a history of all messages between them 
 * Users can edit and delete any message that they have written 
 * Messages are updated in real-time (using WebSockets)
 
-#### Channels - CRUD (2 days)
+#### 4. Channels - CRUD (2 days)
 
 * Users can (1) create channels with users and (2) search for and join channels with other users
 * Channels have creators, many members and users can join many channels 
 * Channel members can send and receive messages in channels they are subscribed to
 * Users can start threads against particular messages and continue their chat
 
-#### Feature (Thread) - CRUD (2 days)
+#### 5. Thread
 
 * Users can start threads in response to messages (in DMs or channels)
 
-#### Bonus feature (Workspace)
+#### 6. Reaction
+
+
+#### 7. Production README (1 day)
+
+#### 8. Bonus feature (Workspace)
 * Users can join workspaces.
 * Channels and DMs exist only within workspace - users can only join channels/ DMs with users in the same workspace
 
-
-
-
-
-#### Bonus features (Notification)
+#### 9. Bonus features (Notification)
 * Users receive notifications if channels or DMs that they are subscribed to receive any messages
 * Messages are updated in real-time (using WebSockets)
