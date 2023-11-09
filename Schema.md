@@ -80,5 +80,7 @@
 | `channel_id`  	| bigint    	| not null, indexed, foreign_key: {to_table: channels} 	|
 | `member_id`   	| bigint    	| not null, indexed, foreign_key: {to_table: users}    	|
 
+* `channel_id` references `channels`
+* `member_id` references `users`
 * `belongs_to: :channel`
 * `belongs_to: :member`
