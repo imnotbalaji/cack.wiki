@@ -29,10 +29,10 @@ Feature List
 
 #### 7. Production README (1 day)
 
-#### 8. Bonus feature (Workspace)
+#### Bonus feature (Workspace)
 * Users can join workspaces.
 * Channels and DMs exist only within workspace - users can only join channels/ DMs with users in the same workspace
 
-#### 9. Bonus features (Notification)
+#### Bonus features (Notification)
 * Users receive notifications if channels or DMs that they are subscribed to receive any messages
 * Messages are updated in real-time (using WebSockets)
