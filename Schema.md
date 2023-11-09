@@ -46,7 +46,7 @@
 | conversation_id   	| bigint    	| not null, indexed, polymorphic: {dms, channels} 	|
 | conversation_type 	| string    	| not null, polymorphic: {dms, channels}          	|
 
-*`belongs_to: :author (class_name: :user)`
+* `belongs_to: :author (class_name: :user)`
 * `belongs_to :conversation, polymorphic: true`
 
 #### `channels`
