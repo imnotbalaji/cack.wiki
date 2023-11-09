@@ -1,3 +1,8 @@
+* '/'
+  * `NavBar`
+  * 
+  * `<Route path = "/userProfile"> Profile </Route>`
+
 * `/login`
   * `LoginForm`
 
