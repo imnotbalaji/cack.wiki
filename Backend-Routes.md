@@ -29,3 +29,4 @@
 `direct_messages`
 
 * `GET /api/dm/:dm_id/messages` - get all messages in a direct_message
+*  `POST /api/direct_messages` - create a new DM 
