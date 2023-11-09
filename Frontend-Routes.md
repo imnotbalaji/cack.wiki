@@ -1,4 +1,4 @@
-* '/'
+* `/`
   * `NavBar`
     * `channelIndex`
       * `chnannelIndexItem`
