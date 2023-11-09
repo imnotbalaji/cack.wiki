@@ -1,4 +1,6 @@
-Feature List 
+## Feature List 
+
+Cack, a slack clone, is a messaging application allowing users to start conversations with other users either privately via DMs or via Channels.
 
 #### 1. Hosting (1/2 day - Date TBD)
 
