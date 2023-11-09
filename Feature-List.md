@@ -13,21 +13,21 @@ Feature List
 * Users can edit and delete any message that they have written 
 * Messages are updated in real-time (using WebSockets)
 
-#### 4. Reactions (1 day)
+#### 4. Reactions (1 day) (16 November)
 * Users can provide reactions to messages 
 
-#### 5. Thread (1 day)
+#### 5. Thread (1 day) (17 November)
 
 * Users can start threads in response to messages (in DMs or channels)
 
-#### 6. Channels - CRUD (2 days)
+#### 6. Channels - CRUD (2 days) (20/21 November)
 
 * Users can (1) create channels with users and (2) search for and join channels with other users
 * Channels have creators, many members and users can join many channels 
 * Channel members can send and receive messages in channels they are subscribed to
 * Users can start threads against particular messages and continue their chat
 
-#### 7. Production README (1 day)
+#### 7. Production README (1 day) (22 November)
 
 #### Bonus feature (Workspace)
 * Users can join workspaces.
