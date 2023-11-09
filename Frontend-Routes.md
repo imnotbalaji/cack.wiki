@@ -4,15 +4,32 @@
 * `/signup` 
   * `SignUpForm`
 
-* `/sidebar` 
-   * `channelIndex`
-      * `channelIndexItem
+
+* `UserProfile`
+   * `UserProfileForm`
+
+* `Navbar`
+  * ``
+
+  * `channelIndex`
+    * `chnannelIndexItem`
+  * `dmIndex`
+     * `dmIndexItem`
+
 
 
 
 
 * `/directmessage/:id` 
-  * `DirectMessage` 
-    * `Messages`
+  * `DirectMessageShow` 
+    * `MessageShow`
 
-* `/channel/:id` - `Channel` 
+* `/directmessage/new
+  * `DirectMessageCreate`
+
+* `/channel/:id` 
+  * `ChannelShow` 
+    * `MessageShow`
+
+* `/message
+   *`/messageForm`
