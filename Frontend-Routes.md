@@ -1,11 +1,18 @@
 * `/login`
   * `LoginForm`
-* `/signup` - `SignUpForm`
+
+* `/signup` 
+  * `SignUpForm`
 
 * `/sidebar` 
+   * `channelIndex`
+      * `channelIndexItem
 
 
 
-* `/directmessage/:id` - `DirectMessage` 
+
+* `/directmessage/:id` 
+  * `DirectMessage` 
+    * `Messages`
 
 * `/channel/:id` - `Channel` 
