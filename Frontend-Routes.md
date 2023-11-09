@@ -4,7 +4,10 @@
       * `chnannelIndexItem`
     * `dmIndex`
       * `dmIndexItem`
-  * `<Route path = "/userProfile"> Profile </Route>`
+  * `<Route path = "/userProfile"> UserProfile </Route>`
+
+* `/userProfile/edit`
+  * `UserProfileForm` modal
 
 * `/login`
   * `LoginForm`
@@ -13,8 +16,7 @@
   * `SignUpForm`
 
 
-* `UserProfile`
-   * `UserProfileForm`
+
 
 * `Navbar`
   * ``
