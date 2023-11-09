@@ -19,4 +19,12 @@
 * `PATCH /api/messages/:id` - edit a message
 * `DELETE /api/messages/:id` - delete a message
 
+`channels`
 
+* `GET /api/channels/:channel_id/messages` - get all messages in a channel
+* `POST /api/channels` - create a new channel 
+* `PATCH /api/channels/:id` - edit a channel 
+
+`direct_messages`
+
+* `GET /api/dm/:dm_id/messages` - get all messages in a direct_message
