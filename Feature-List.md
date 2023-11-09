@@ -30,10 +30,9 @@ Cack, a slack clone, is a messaging application allowing users to start conversa
 
 #### 6. Channels - CRUD (2 days) (20/21 November)
 
-* Users can (1) create channels with users and (2) search for and join channels with other users
+* Users can (1) create channels with other users and (2) search for and join channels with other users
 * Users can view messages in any channel..
 * But only members can send messages in the channel and receive updates on their sidebars 
-* Channels have creators, many members and users can join many channels 
 
 #### 7. Production README (0.5 day) (22 November)
 
