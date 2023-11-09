@@ -7,21 +7,27 @@
                             email: "harrypotter@hogwarts.com",
                             displayName: "HarryPotter",
                             photoURL: "/images/H.png",
-                            userStatus: "Fighting Voldemort"
+                            userStatus: "Fighting Voldemort",
+                            directMessages: [1,2,3],
+                            channels: [3,4,6]
                         },
                         2: {
                             userId: 2
                             email: "herminoegranger@hogwarts.com",
                             displayName: "Hermione Granger",
                             photoURL: "/images/H.png",
-                            userStatus: "In the library"
+                            userStatus: "In the library",
+                            directMessages: [1,2,3],
+                            channels: [3,4,6]
                         },
                         3: {
                             userId: 3
                             email: "ronweasley@hogwarts.com",
                             displayName: "Ron Weasley",
                             photoURL: "/images/R.png",
-                            userStatus: "Wasting time"
+                            userStatus: "Wasting time",
+                            directMessages: [1,2,3],
+                            channels: [3,4,6]
                         }
                        },
              messages: {
