@@ -25,11 +25,11 @@
 
 `channels`
 
-* `GET /api/channels/:channel_id/messages` - get all messages in a channel
+* `GET /api/channels/:channel_id/ - Get all channel details
 * `POST /api/channels` - create a new channel 
 * `PATCH /api/channels/:id` - edit a channel 
 
 `direct_messages`
 
-* `GET /api/dm/:dm_id/messages` - get all messages in a direct_message
+* `GET /api/dm/:dm_id - get all dm details
 *  `POST /api/direct_messages` - create a new DM 
