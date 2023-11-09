@@ -1,6 +1,8 @@
-#### Hosting 
+Feature List 
 
-#### User Authentication (2 days)
+#### 1. Hosting 
+
+#### 2. User Authentication (2 days)
 * Users can sign-up for a new account with username/ email
 * Users cannot use any of the primary features (DMs, Channels) without logging in 
 * Two different demo logins for the site (to test live chat)
