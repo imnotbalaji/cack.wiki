@@ -7,5 +7,5 @@ Live website: To be added
 * [Feature List](https://github.com/imnotbalaji/cack/wiki/Feature-List)
 * [Schema](https://github.com/imnotbalaji/cack/wiki/Schema)
 * [Sample State](https://github.com/imnotbalaji/cack/wiki/Sample-State)
-* [Backend Routes](https://github.com/imnotbalaji/cack/wiki/Feature-List)
-* [Frontend Routes](https://github.com/imnotbalaji/cack/wiki/Feature-List)
+* [Backend Routes](https://github.com/imnotbalaji/cack/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/imnotbalaji/cack/wiki/Frontend-Routes)
