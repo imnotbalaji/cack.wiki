@@ -39,7 +39,8 @@
 | `dm_id`       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
 | `member_id`   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
 
-
+* `dm_id` references `direct_messages`
+* `member_id` references `users`
 * `belongs_to :direct_message`
 * `belongs_to :member`
 
