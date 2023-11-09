@@ -27,7 +27,7 @@ Feature List
 * Channel members can send and receive messages in channels they are subscribed to
 * Users can start threads against particular messages and continue their chat
 
-#### 7. Production README (1 day) (22 November)
+#### 7. Production README (0.5 day) (22 November)
 
 #### Bonus feature (Workspace)
 * Users can join workspaces.
