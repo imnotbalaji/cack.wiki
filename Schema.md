@@ -2,16 +2,19 @@
 
 | column name     	| data type 	| details                              	|
 |-----------------	|-----------	|--------------------------------------	|
-| id              	| bigint    	| not null, primary key                	|
-| email           	| string    	| not null, indexed, unique, in email regex     	|
-| password_digest 	| string    	| not null                             	|
-| session_token   	| string    	| not null, indexed, unique            	|
-| display_name    	| string    	| not null, auto_generated at creation 	|
-| status          	| string    	| not null, default: active            	|
-| photo_url       	| string    	| not null, auto_generated             	|
-| created_at      	| datetime  	| not null                             	|
-| updated_at      	| datetime  	| not null                             	|
+| `id`              	| bigint    	| not null, primary key                	|
+| `email`           	| string    	| not null, indexed, unique, in email regex     	|
+|`password_digest` 	| string    	| not null                             	|
+| `session_token`   	| string    	| not null, indexed, unique            	|
+| `display_name`    	| string    	| not null, auto_generated at creation 	|
+| `user_status`          	| string    	| not null, default: active            	|
+| `profile_photo_url`       	| string    	| not null, auto_generated             	|
+| `created_at`      	| datetime  	| not null                             	|
+| `updated_at`      	| datetime  	| not null                             	|
 
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* index on `display_name, unique: true`
 * `has_many :dm_members`
 * `has_many :dms through: :dm_members source: :direct_messages`
 * `has_many :channels through: :channel_members source: :channel`
