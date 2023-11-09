@@ -1,83 +1,103 @@
 ```js
 {
     entities: {
-                users: {1:{
-                        user_id: 1
-                        username: "harry_potter"
+                users: {
+                        1: {
+                            userId: 1
+                            email: "harrypotter@hogwarts.com",
+                            displayName: "HarryPotter",
+                            photoURL: "/images/H.png",
+                            userStatus: "Fighting Voldemort"
                         },
-                        2:{
-                        user_id: 2,
-                        username: "herminone_granger"
+                        2: {
+                            userId: 2
+                            email: "herminoegranger@hogwarts.com",
+                            displayName: "Hermione Granger",
+                            photoURL: "/images/H.png",
+                            userStatus: "In the library"
                         },
-                        3:{
-                        user_id: 3,
-                        username: "ron_weasley"
+                        3: {
+                            userId: 3
+                            email: "ronweasley@hogwarts.com",
+                            displayName: "Ron Weasley",
+                            photoURL: "/images/R.png",
+                            userStatus: "Wasting time"
                         }
-                         },
-                messages: {1:{
-                            message_id: 1
+                       },
+             messages: {
+                        1: {
+                            messageId: 1
                             body: "Have you seen the horcrux"
-                            created_at: "2PM, 1 August 1991"
-                            author_id: 1
-                            group_id: 3
-                            group_type: dm
-                            },
-                        2:{
-                            message_id: 2
+                            createdAt: "2PM, 1 August 1991"
+                            authorId: 1
+                            conversationId: 3
+                            conversationType: directMessage
+                        },
+                        2: {
+                            messageId: 2
                             body: "It's in the ring"
-                            created_at: "2:02PM, 1 August 1991"
-                            author_id: 2
-                            group_id: 3
-                            group_type: dm
-                            },
-                        3:{
-                            message_id: 3
+                            createdAt: "2:02PM, 1 August 1991"
+                            authorId: 2
+                            conversationId: 1
+                            conversationType: directMessage
+                        },
+                        3: {
+                            messageId: 3
                             body: "Let's break it"
-                            created_at: "2:03PM, 1 August 1991"
-                            author_id: 3
-                            group_id: 3
-                            group_type: dm
-                            }
-                        },
-                dms: {1:{
-                        messages: [1,2,3] // Arranged in the order of created_at
-                        members: [1,2,3]
-                        },
-                    2:{
-                        messages: [3,4,5] // Arranged in the order of created_at
-                        members: [1,2,3]
-                        },
-                    3:{
-                        messages: [1,2,3] // Arranged in the order of created_at
-                        members: [1,2,3]
+                            createdAt: "2:03PM, 1 August 1991"
+                            authorId: 3
+                            conversationId: 1
+                            conversationType: channel
                         }
-                    },
-                channels: {1:{
-                            channel_name: "Gryffindor", 
+                       },
+       directMessages: {
+                        1: {
+                            members: [1,2,3]
+                            messages: [1,2,3] // Arranged in the order of created_at   
+                        },
+                        2: {
+                            members: [1,2,3]
+                            messages: [3,4,5] // Arranged in the order of created_at
+                        },
+                        3: {
+                            members: [1,2,3]
+                            messages: [1,2,3] // Arranged in the order of created_at
+                        }
+                       },
+             channels: {
+                        1: {
+                            channelName: "Gryffindor", 
                             members: [1,2,3],
                             messages: [7,8,9] // Arranged in the order of created_at
-                            },
-                        2:{
-                            channel_name: "Slytherin", 
+                        },
+                        2: {
+                            channelName: "Slytherin", 
                             members: [4,5,3],
                             messages: [7,8,9] // Arranged in the order of created_at
-                            },
-                        3:{
-                            channel_name: "Hufflepuff", 
+                        },
+                        3: {
+                            channelName: "Hufflepuff", 
                             members: [4,5,3],
                             messages: [7,8,9] // Arranged in the order of created_at
-                            }
+                    
                         }
-                 },
-    session: {
-              current_user: 2
-             },
-    errors: {
-             login: ["Invalid credentials"] 
-             message: ["message body cannot be blank"]
-              },
-    ui: {
-      loading: false,
-      theme: day/ night
-       }
+                       },
+              session: {
+                          currentUser: {
+                            userId: 1
+                            email: "harrypotter@hogwarts.com",
+                            displayName: "HarryPotter",
+                            photoURL: "/images/H.png",
+                            userStatus: "Fighting Voldemort"
+                          }
+                       },
+               errors: {
+                          login: ["Invalid credentials"],
+                          signup: ['email not valid","password too short"],
+                          access: ['User does not have access']  
+                       },
+                   ui: {
+                        loading: false,
+                        theme: day/ night
+                       }
 }
