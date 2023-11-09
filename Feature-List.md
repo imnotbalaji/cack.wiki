@@ -14,7 +14,7 @@ Feature List
 * Users can edit their profile details after signing up
 * Auto-create a unique display name based on their sign up email
 * Can add optional details to be displayed on profile page: phone number, about me, status (online - default if they are logged_in somewhere, Out of office , Working etc.)
-* Default photo set to an alhabet photo of the first letter of their display name; Users can upload photos if required
+* Default photo set to an alhabet photo of the first letter of their display name; (Bonus) Users can upload photos if required
 
 #### 4. Direct Messaging (one or more users) (3 days) (CRUD)(14/15/16 November)
 * Users can search for other users and message them - can start a DM with one or more users at the same time 
