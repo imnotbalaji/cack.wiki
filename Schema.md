@@ -12,8 +12,8 @@
 | created_at      	| datetime  	| not null                             	|
 | updated_at      	| datetime  	| not null                             	|
 
-* `has_many :channels`
-* `has_many :direct_messages through: direct_messages_join_table`
+* `has_many :dm_members
+* `has_many :dms through: :dm_members source: :direct_messages
 
 #### `direct_messages`
 
@@ -21,16 +21,21 @@
 |-------------	|-----------	|-----------------------	|
 | id          	| bigint    	| not null, primary key 	|
 
-* `has_many :members through: direct_messages_join_table`
-* `has_many :messages`
+* `has_many :dm_members 
+* `has_many :members, through :dm_members, source: :members
 
-#### `direct_messages_join_table`
+
+
+#### `dm_members` (Join Table)
 
 | column name 	| data type 	| details                                               	|
 |-------------	|-----------	|-------------------------------------------------------	|
 | id          	| bigint    	| not null, primary key                                 	|
 | dm_id       	| bigint    	| not null, indexed, foreign_key: {to: direct_messages} 	|
 | member_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
+
+* `belongs_to :direct_message
+* `belongs_to :members
 
 #### `messages`
 
