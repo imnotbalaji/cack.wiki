@@ -16,17 +16,17 @@
 * index on `session_token, unique: true`
 * index on `display_name, unique: true`
 * `has_many :dm_members`
-* `has_many :dms through: :dm_members source: :direct_messages`
+* `has_many :dms through: :dm_members source: :direct_message`
 * `has_many :channels through: :channel_members source: :channel`
 
 #### `direct_messages`
 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
-| id          	| bigint    	| not null, primary key 	|
+| `id`          	| bigint    	| not null, primary key 	|
 
 * `has_many :dm_members` 
-* `has_many :members, through :dm_members, source: :members`
+* `has_many :members, through :dm_members, source: :member`
 * `has_many :messages, as: :conversation` (polymorphic association)
 
 #### `dm_members` (Join Table)
@@ -38,17 +38,19 @@
 | member_id   	| bigint    	| not null, indexed, foreign_key: {to: users}           	|
 
 * `belongs_to :direct_message`
-* `belongs_to :members`
+* `belongs_to :member`
 
 #### `messages`
 
 | column name       	| data type 	| details                                         	|
 |-------------------	|-----------	|-------------------------------------------------	|
-| id                	| bigint    	| not null, primary_key                           	|
-| message           	| text      	| not null                                        	|
-| author_id         	| bigint    	| not null, indexed, foreign_key: {to:users}      	|
-| conversation_id   	| bigint    	| not null, indexed, polymorphic: {dms, channels} 	|
-| conversation_type 	| string    	| not null, polymorphic: {dms, channels}          	|
+| `id`                	| bigint    	| not null, primary_key                           	|
+| `message`           	| text      	| not null                                        	|
+| `author_id`         	| bigint    	| not null, indexed, foreign_key: {to:users}      	|
+| `conversation_id`   	| bigint    	| not null, indexed, polymorphic: {dms, channels} 	|
+| `conversation_type` 	| string    	| not null, polymorphic: {dms, channels}          	|
+| `created_at`        	| datetime  	| not null                                        	|
+| `updated_at`        	| datetime  	| not null                                        	|
 
 * `belongs_to: :author (class_name: :user)`
 * `belongs_to :conversation, polymorphic: true`
