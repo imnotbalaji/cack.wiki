@@ -56,7 +56,8 @@
 | `created_at`        	| datetime  	| not null                                        	|
 | `updated_at`        	| datetime  	| not null                                        	|
 
-* `belongs_to: :author (class_name: :user)`
+* `author_id` references `users`
+* `belongs_to: :author, primary_key: :id, foreign_key: :author_id, class_name: :User`
 * `belongs_to :conversation, polymorphic: true`
 
 #### `channels`
@@ -65,8 +66,8 @@
 |-------------	|-----------	|---------------------------------	|
 | `id`          	| bigint    	| not null, primary key           	|
 | `name`        	| string    	| not null, indexed, unique: true 	|
-| `created_at`        	| datetime    	| not null, indexed, unique: true 	|
-| `updated_at`        	| datetime    	| not null, indexed, unique: true 	|
+| `created_at`        	| datetime    	| not null	|
+| `updated_at`        	| datetime    	| not null|
 
 * `has_many :messages, as: :conversation` (polymorphic association)
 * `has_many :members through: :channel_members, source: :member`
