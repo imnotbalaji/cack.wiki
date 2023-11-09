@@ -57,7 +57,7 @@
 | id          	| bigint    	| not null, primary key           	|
 | name        	| string    	| not null, indexed, unique: true 	|
 
-* `has_many :messages, as: :conversation` (polymorphic association)`
+* `has_many :messages, as: :conversation` (polymorphic association)
 * `has_many :members through: :channel_members, source: :member`
 
 #### `channel_members`(join_table
