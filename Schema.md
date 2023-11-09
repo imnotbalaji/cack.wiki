@@ -49,7 +49,7 @@
 | column name       	| data type 	| details                                         	|
 |-------------------	|-----------	|-------------------------------------------------	|
 | `id`                	| bigint    	| not null, primary_key                           	|
-| `message`           	| text      	| not null                                        	|
+| `body`           	| text      	| not null                                        	|
 | `author_id`         	| bigint    	| not null, indexed, foreign_key: {to:users}      	|
 | `conversation_id`   	| bigint    	| not null, indexed, polymorphic: {dms, channels} 	|
 | `conversation_type` 	| string    	| not null, polymorphic: {dms, channels}          	|
