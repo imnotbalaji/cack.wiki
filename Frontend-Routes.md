@@ -1,6 +1,9 @@
 * '/'
-  * `<NavBar`
-  * ``
+  * `NavBar`
+    * `channelIndex`
+      * `chnannelIndexItem`
+    * `dmIndex`
+      * `dmIndexItem`
   * `<Route path = "/userProfile"> Profile </Route>`
 
 * `/login`
@@ -16,10 +19,7 @@
 * `Navbar`
   * ``
 
-  * `channelIndex`
-    * `chnannelIndexItem`
-  * `dmIndex`
-     * `dmIndexItem`
+
 
 
 
