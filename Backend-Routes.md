@@ -6,6 +6,7 @@
 
 `users`
 * `POST /api/users` - sign up
+* `GET /api/user/:id` - get relevant information for users
 
 `session`
 
