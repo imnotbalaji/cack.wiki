@@ -60,7 +60,7 @@
 * `has_many :messages, as: :conversation` (polymorphic association)
 * `has_many :members through: :channel_members, source: :member`
 
-#### `channel_members`(join_table
+#### `channel_members`(Joins Table)
 
 | column name 	| data type 	| details                                     	|
 |-------------	|-----------	|---------------------------------------------	|
