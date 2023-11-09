@@ -15,28 +15,12 @@
 * `/signup` 
   * `SignUpForm`
 
-
-
-
-* `Navbar`
-  * ``
-
-
-
-
-
-
-
 * `/directmessage/:id` 
   * `DirectMessageShow` 
     * `MessageShow`
-
-* `/directmessage/new
-  * `DirectMessageCreate`
+  * `MessageCreateForm`
 
 * `/channel/:id` 
   * `ChannelShow` 
     * `MessageShow`
-
-* `/message
-   *`/messageForm`
+  * `MessageCreateForm`
